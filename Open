@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Confession</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            padding: 50px;
+            color: #333;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            max-width: 500px;
+            margin: auto;
+        }
+        h1 {
+            color: #ff4d6d;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #ff4d6d;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+        a:hover {
+            background: #e63950;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Hey... 💖</h1>
+        <p>
+            I just want to say something I've been keeping for a while...
+        </p>
+
+        <p>
+            Since September, I've been quietly admiring you.  
+            I don't always show it, but you're someone who makes my day a little brighter without even trying.
+        </p>
+
+        <p>
+            I don't know if you'll ever feel the same, but I just wanted to be honest.  
+            I like you... more than just a little.
+        </p>
+
+        <p>
+            No pressure, no expectations. I just wanted you to know what's in my heart. 💕
+        </p>
+
+        <!-- Link to another page -->
+        <a href="Video.html">Open</a>
+    </div>
+
+</body>
+</html>
